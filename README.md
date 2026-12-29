@@ -1,46 +1,31 @@
-# 英语单词复习系统
+[![英语词汇练习 · 单元练习 · 混合复习 · 模拟测试](showcase/cover.svg)](https://delermanboy.github.io/english-vocabulary-practice/)
 
-一个现代化的英语单词学习和练习平台，支持多种练习模式。
+# 英语词汇练习
 
-## 功能特点
+用选词填空复习 8 个单元的 246 个英语单词。
 
-### 📚 三种练习模式
+**[↗ 在线体验](https://delermanboy.github.io/english-vocabulary-practice/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
 
-1. **单元练习** - 选择特定单元，专注练习该单元的所有单词
-2. **混合练习** - 自由选择多个单元进行综合复习
-3. **模拟测试** - 标准化测试：15道题 + 5个干扰词，模拟真实考试
+## 从这里开始
 
-### ✨ 核心功能
+从「单元练习」选一本书里的一个单元。熟悉词义后，改用「混合练习」打乱词汇顺序，最后通过模拟测试复盘错题。
 
-- 选词填空式练习
-- 自动判分与正确率统计
-- 错题详解与解析
-- 响应式设计，支持多种设备
-- 现代化渐变UI设计
-- 流畅的交互动画
+## 界面预览
 
-## 快速开始
+| 选择单元 | 练习模式 |
+| :---: | :---: |
+| [![选择单元](showcase/detail.jpg)](showcase/detail.jpg) | [![练习模式](showcase/home.jpg)](showcase/home.jpg) |
 
-### 安装依赖
+## 本地运行
 
-```bash
-cd english-vocabulary-practice
-npm install
-```
+项目使用 React、TypeScript 和 Vite。克隆仓库并进入项目目录后，安装依赖并启动开发服务器。
 
-### 开发模式
-
-```bash
+~~~sh
+npm ci
 npm run dev
-```
+~~~
 
-访问 http://localhost:3000 即可使用。
-
-### 生产构建
-
-```bash
-npm run build
-```
+打开终端显示的本地地址。运行 `npm run build` 可生成静态站点。
 
 ### 解析Word文档（可选）
 
