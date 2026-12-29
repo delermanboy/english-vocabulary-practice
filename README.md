@@ -1,4 +1,4 @@
-[![英语词汇练习 · 单元练习 · 混合复习 · 模拟测试](showcase/cover.svg)](https://delermanboy.github.io/english-vocabulary-practice/)
+[![英语词汇练习 · 单元练习 · 混合复习 · 模拟测试](showcase/cover.jpg)](https://delermanboy.github.io/english-vocabulary-practice/)
 
 # 英语词汇练习
 
@@ -6,9 +6,13 @@
 
 **[↗ 在线体验](https://delermanboy.github.io/english-vocabulary-practice/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
 
-## 从这里开始
+## 从记得单词到选对单词
 
-从「单元练习」选一本书里的一个单元。熟悉词义后，改用「混合练习」打乱词汇顺序，最后通过模拟测试复盘错题。
+**第一遍**　按单元看词汇池，在句子中选词。
+
+**第二遍**　混合多个学过的单元，减少靠顺序猜答案的机会。
+
+**第三遍**　用 15 道题和 5 个干扰词做一次模拟测试，交卷后复习错题。
 
 ## 界面预览
 
