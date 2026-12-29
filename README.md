@@ -1,10 +1,22 @@
-[![英语词汇练习 · 单元练习 · 混合复习 · 模拟测试](showcase/cover.jpg)](https://delermanboy.github.io/english-vocabulary-practice/)
+<a href="https://delermanboy.github.io/english-vocabulary-practice/"><img width="100%" src="public/reel/cover.jpg" alt="英语词汇练习"></a>
 
-# 英语词汇练习
+<p align="center"><a href="https://delermanboy.github.io/english-vocabulary-practice/"><img width="32.8%" src="public/reel/open.svg" alt="练习词汇"></a><a href="https://delermanboy.github.io/english-vocabulary-practice/reel/#demo"><img width="32.8%" src="public/reel/play.svg" alt="填明信片"></a><a href="https://delermanboy.github.io/english-vocabulary-practice/reel/#film"><img width="32.8%" src="public/reel/watch.svg" alt="短片 00:13"></a></p>
 
 用选词填空复习 8 个单元的 246 个英语单词。
 
-**[↗ 在线体验](https://delermanboy.github.io/english-vocabulary-practice/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
+## 寄一张英文明信片
+
+选择合适的词补全句子，再翻到下一张明信片。 [打开交互演示 ↗](https://delermanboy.github.io/english-vocabulary-practice/reel/#demo)
+
+<a href="https://delermanboy.github.io/english-vocabulary-practice/reel/#demo"><img width="100%" src="public/reel/interaction.gif" alt="寄一张英文明信片"></a>
+
+<sub>明信片是独立例句，完整词库见练习站。</sub>
+
+## 把单词放回句子里
+
+选择 Book 1 的第六单元，从词汇池中找出适合当前语境的词。 [观看 13 秒实录 ↗](https://delermanboy.github.io/english-vocabulary-practice/reel/#film)
+
+<a href="https://delermanboy.github.io/english-vocabulary-practice/reel/#film"><img width="100%" src="public/reel/live.gif" alt="选择单元练习 · 进入 Book 1 · Unit 6 · 在词汇池中选词"></a>
 
 ## 从记得单词到选对单词
 
@@ -14,11 +26,14 @@
 
 **第三遍**　用 15 道题和 5 个干扰词做一次模拟测试，交卷后复习错题。
 
-## 界面预览
+<details>
+<summary>展开原始界面截图</summary>
 
 | 选择单元 | 练习模式 |
 | :---: | :---: |
 | [![选择单元](showcase/detail.jpg)](showcase/detail.jpg) | [![练习模式](showcase/home.jpg)](showcase/home.jpg) |
+
+</details>
 
 ## 本地运行
 
@@ -33,13 +48,13 @@ npm run dev
 
 ### 解析Word文档（可选）
 
-如果你想从原始Word文档解析数据：
+可使用解析脚本从本地 Word 文档导入数据。
 
 ```bash
 npm run parse-data
 ```
 
-> 注意：需要将Word文档放置在正确的目录中。
+> 请先按解析脚本中的路径放置 Word 文档。
 
 ## 项目结构
 
@@ -63,7 +78,7 @@ english-vocabulary-practice/
 
 ## 数据说明
 
-当前包含7个单元，共70个核心词汇，每个单词配有：
+当前词库包含 8 个单元、246 条词汇记录。每条记录包含以下字段。
 - 词性
 - 中文释义
 - 英文例句
