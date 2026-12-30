@@ -1,6 +1,6 @@
 <a href="https://delermanboy.github.io/english-vocabulary-practice/"><img width="100%" src="public/reel/cover.jpg" alt="英语词汇练习"></a>
 
-<p align="center"><a href="https://delermanboy.github.io/english-vocabulary-practice/"><img width="32.8%" src="public/reel/open.svg" alt="练习词汇"></a><a href="https://delermanboy.github.io/english-vocabulary-practice/reel/#demo"><img width="32.8%" src="public/reel/play.svg" alt="填明信片"></a><a href="https://delermanboy.github.io/english-vocabulary-practice/reel/#film"><img width="32.8%" src="public/reel/watch.svg" alt="短片 00:13"></a></p>
+<p align="center"><a href="https://delermanboy.github.io/english-vocabulary-practice/"><img width="32.8%" src="public/reel/open.svg" alt="练习词汇"></a><a href="https://delermanboy.github.io/english-vocabulary-practice/reel/#demo"><img width="32.8%" src="public/reel/play.svg" alt="填明信片"></a><a href="https://delermanboy.github.io/delermanboy/watch/english-vocabulary-practice/"><img width="32.8%" src="public/reel/watch.svg" alt="短片 00:13"></a></p>
 
 用选词填空复习 8 个单元的 246 个英语单词。
 
@@ -101,3 +101,7 @@ english-vocabulary-practice/
 ## 许可证
 
 MIT
+
+---
+
+<sub>[作品放映室](https://delermanboy.github.io/delermanboy/)　 /　 [全部 14 部短片](https://delermanboy.github.io/delermanboy/#works)　 ·　 接着看　[中国近现代史纲要 ↗](https://delermanboy.github.io/delermanboy/watch/china-history-quiz/)</sub>
